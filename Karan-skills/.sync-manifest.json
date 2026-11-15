@@ -7,14 +7,8 @@
     "skills attached to cron jobs whose last_run_at falls within the usage window"
   ],
   "source": "~/.hermes/skills",
-  "skill_count": 74,
+  "skill_count": 69,
   "skills": [
-    {
-      "name": "adversarial-technical-artifact-review",
-      "path": "software-development/adversarial-technical-artifact-review",
-      "files": 11,
-      "sha256": "051a2a45631d546b8a6e91491bd2ef44ebcd408ef91cee22f18b7a33a60b1112"
-    },
     {
       "name": "agent-workflow-orchestration",
       "path": "devops/agent-workflow-orchestration",
@@ -52,12 +46,6 @@
       "sha256": "105adbc5f13a64c162913eaafd720b9226214c4c552aade5bfc84680d2162d79"
     },
     {
-      "name": "autonomous-pr-prover",
-      "path": "software-development/autonomous-pr-prover",
-      "files": 16,
-      "sha256": "3ed7a8c15775851bc22c1d91c12184d3c6569fbc76d4feed786eab6559500594"
-    },
-    {
       "name": "baoyu-visual-storytelling",
       "path": "creative/baoyu-visual-storytelling",
       "files": 115,
@@ -85,7 +73,7 @@
       "name": "creative-html-visual-artifacts",
       "path": "creative/creative-html-visual-artifacts",
       "files": 94,
-      "sha256": "16c03cc83435aa7c88c6023e82062e0754e914aeebfa6637d351d5f4e1fd7e0a"
+      "sha256": "4773b415d660a2c3ec2680f7da7bfca8ed4da369f666afe910c431fa23012641"
     },
     {
       "name": "cross-system-mission-control",
@@ -110,12 +98,6 @@
       "path": "devops/design-mode-toolkit",
       "files": 2,
       "sha256": "50efe15769752094b7d10721add5898e02fc25d16a2bdad9a38e125104e1d3e8"
-    },
-    {
-      "name": "deterministic-validator-review",
-      "path": "software-development/deterministic-validator-review",
-      "files": 22,
-      "sha256": "c11817c452d8eb607241081a567725a53db3f245c89c68b2d65a9f349cd66166"
     },
     {
       "name": "email-action-workflow",
@@ -208,12 +190,6 @@
       "sha256": "032972dd9434dc3067c92b54ac7a1aba6fd9f4c2c53eb3e1f83dc76e067fd02d"
     },
     {
-      "name": "inquiry-form-formspree",
-      "path": "inquiry-form-formspree",
-      "files": 1,
-      "sha256": "7c11240435a91f09c1e11671edabade6f8fa1a4a119d98a8d462fd2f59de17ba"
-    },
-    {
       "name": "integration-audit-review",
       "path": "software-development/integration-audit-review",
       "files": 2,
@@ -250,12 +226,6 @@
       "sha256": "536c2635c0c702fa594512851e3a690300608337eaf2d4256a1bb819c251298d"
     },
     {
-      "name": "linear-issue-specs",
-      "path": "productivity/linear-issue-specs",
-      "files": 1,
-      "sha256": "015b48483e2a04785f92b61ff995a6c55042131e202a6192585c11f44b37c829"
-    },
-    {
       "name": "linear-work-order",
       "path": "productivity/linear-work-order",
       "files": 3,
@@ -265,7 +235,7 @@
       "name": "linkedin-post-workflow",
       "path": "social-media/linkedin-post-workflow",
       "files": 3,
-      "sha256": "ac8d21904ebed4bc226f8da0be89bc131c87924f90fb3172cd188148cfb59b48"
+      "sha256": "e9048384edcf555a5458e10c60bfa8072be7c243b1eb5f8b1468408ed5b906bd"
     },
     {
       "name": "local-seo-visibility-ops",
@@ -373,7 +343,7 @@
       "name": "research-workflow",
       "path": "research/research-workflow",
       "files": 21,
-      "sha256": "9c21f15117145c8ce57eeae2860ffcbef1f9d6cee1aedd8cce1c7bc306613c3d"
+      "sha256": "09f2dc8f1d77dc7eb4ef7e8b3ffe3eaad445bba7d94447885e8c7d7b7e216bf6"
     },
     {
       "name": "review-artifact-relay-and-state-barriers",
@@ -421,7 +391,7 @@
       "name": "treg",
       "path": "mcp/treg",
       "files": 2,
-      "sha256": "c28aa65153d7d2c2b24b30b866972fd1b40b444936079dbd68fbb6582872d243"
+      "sha256": "a953cc3630b2e9763e6fc2106db26e2eb3153769eb7fdadd0dd972b5b32e2e3e"
     },
     {
       "name": "verified-merge-closeout",

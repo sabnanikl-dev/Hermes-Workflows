@@ -39,16 +39,21 @@ Make complete standalone files with inline CSS/JS unless the user asks for a fra
 
 For research/report artifacts synthesized from repo dives, NotebookLM, or subagent findings:
 1. Build a real standalone `.html` file with navigable sections, executive summary, evidence/caveats, and concrete next actions — not just prose dumped into HTML.
-For research/report artifacts synthesized from repo dives or subagent findings:
-1. Build a real standalone `.html` file with navigable sections, executive summary, evidence/caveats, and concrete next actions — not just prose dumped into HTML.
 2. For meeting briefs, make dense opening pages scannable: use a numbered workflow diagram for process, first-version/later panels for scope, and decision cards with note space for discussion. Avoid turning approved prose into another unbroken column. Scope layout-only changes to the requested pages, preserve source wording, and verify untouched PDF pages by pixel comparison when practical. Karan prefers visual grouping over walls of text in meeting materials.
-3. Verify the file exists and contains the required sections before previewing.
-3. If direct `file://` browser navigation is blocked, serve the containing directory with a temporary local HTTP server and open `http://127.0.0.1:<port>/<file>`.
+3. Verify the file exists and contains the required sections before previewing. Serve the containing directory with a temporary local HTTP server and open `http://127.0.0.1:<port>/<file>` rather than relying on `file://`.
 4. Run visual QA with a screenshot/browser vision pass for layout, legibility, cards/tables/diagrams, and responsive plausibility.
 5. Check the browser console for JavaScript/render errors. For paginated HTML-to-PDF reports, inspect the actual PDF, not only screen screenshots: screen `min-height` can expand and hide print clipping. Under print media, assert each page's `scrollHeight <= clientHeight` and the last content block ends above its footer; then verify PDF page count and render all pages for a visual pass. Temporarily make sticky navigation static when taking section screenshots so it does not overlay later sections. Check decorative-font digits and punctuation at full size; demo fonts can replace a hyphen with a watermark glyph. Use a system-font span or rephrase the affected heading, then re-render.
 6. For high-stakes operational plans, use the iterative source-feedback + adversarial-review loop in `references/iterative-plan-artifact-review-loop.md`: send a compact plan summary back to source notebooks/research systems, patch the artifact, run separate adversarial reviewer lenses, patch again, then re-render/verify.
 7. Stop the temporary preview server before final handoff.
 8. In the final response, give the artifact path plus what was actually verified.
+
+### Scoped visual revisions and layered collages
+
+1. Preserve the accepted source as a versioned baseline. For a request to change one visual region, copy the source and scope new markup/CSS to that region; do not retune the approved headline, product UI, palette or caption incidentally.
+2. Build deliberate disorder with positioned wrappers, rotated backing sheets, handwritten annotations, strike-throughs, sticky notes and scribbled connectors. Use stacking order to keep the finished product above decorative input layers. Separate decorative marks from semantic diagram edges; only the latter need node-to-node geometry.
+3. Keep intended partial occlusion distinct from accidental text overflow. After rendering, check each sticky/card with `element.scrollHeight <= element.clientHeight`; increase its height/padding allowance or reduce local type size when wrapping pushes text outside the paper. Rotated bounding boxes alone cannot detect internal text spill.
+4. Inspect both the full export and a phone-feed-sized preview. Let secondary collage text provide texture, but keep the hook, focal questions, main product and illustrative/stage labels legible. Never infer visual quality from a no-overflow assertion alone.
+5. Verify preservation at the level actually checked: compare unchanged source fragments or component styles, then inspect the render. Claim pixel-identical preservation only after an image comparison passes; matching source is not proof of identical rasterization. Save editable source and final export together and deliver the image with a brief targeted-change summary.
 
 ### Engineering-aligned app walkthrough videos
 
