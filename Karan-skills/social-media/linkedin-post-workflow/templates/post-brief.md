@@ -15,8 +15,15 @@ Status: idea / local draft / awaiting approval / approved / published / verifica
 - Unknown/in-development claims:
 - Source freshness needed:
 
+## Story selection — when choosing a new topic
+- Candidate shortlist: work example | reader decision | distinctive lesson | source/proof | positioning fit | preparation/disclosure burden.
+- Recommended story and why this next:
+
 ## Candidate
-- Opening:
+- Two internal opening approaches, when not already accepted:
+- Selected opening:
+- Opening promise:
+- Bridge sentence and body payoff:
 - Concrete example:
 - Plain-language explanation:
 - Reader action:

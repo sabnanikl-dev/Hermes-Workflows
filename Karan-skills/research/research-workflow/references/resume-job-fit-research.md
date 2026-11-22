@@ -91,26 +91,28 @@ Use this hierarchy:
 
 Always label estimates as official, snippet-based, or market estimate. Avoid presenting estimated comp as guaranteed.
 
-### 7. Fit rating rubric
-Rate each role 1–10 based on:
-- 35% direct experience overlap with resume responsibilities
-- 25% domain/industry match
-- 20% tools/process match, e.g. CRM, BEOs, proposals, F&B, vendor coordination
-- 10% seniority match/stretch
-- 10% practical constraints, e.g. location, schedule, full-time status, pay quality
-
-Call out if a role is a strong fit but low-pay/part-time, or a good reach due to seniority.
+### 7. Screen for an interview, not just title similarity
+1. Read the exact employer description and application. Record the job’s output and how success is measured, then split minimum qualifications, preferences, and practical constraints. Knowing the employer’s buyer is an advantage, not proof the candidate has done the job. If the direct form renders but the board feed omits its ID, report both; neither establishes that applications are being reviewed.
+2. Map decisive requirements to **direct evidence / adjacent evidence / not established**. For tenure, date the qualifying work itself rather than counting every year under an adjacent title. For each build, identify the candidate’s contribution, users, deployment or prototype status, and what someone could do afterward. Keep independent evaluations attributed to the project tested. Report former manual effort as a baseline, not hours saved, unless current review effort is known.
+3. Identify one likely screen-out per employer and ask for the smallest fact that could change the assessment. For implementation roles, seek a dated discovery-to-handoff example; for GTM builder roles, a seller workflow and its commercial measure; for applied AI roles, a shipped integration, a failure case, and how it was evaluated. If evidence is unavailable, leave the gap visible. Where the employer asks to see work, prefer an existing shareable build; otherwise suggest a clearly labeled demo with synthetic or public inputs and a measurement plan, not invented outcomes.
+4. Tailor the opening and select different evidence, not merely a different bullet order. Keep the combined screening analysis private. Return each role’s reason to interview, residual risk and next action. Use a numerical fit rating only when requested; label it editorial judgment, never an ATS score or interview probability.
 
 ### 8. Output format
 Use a concise table with:
 - Role/company/location
 - Why it fits
 - Brief job description
-- Salary estimate
-- Fit rating
+- Employer-posted compensation, distinguishing base from OTE and current hiring range from the full pay band; mark undisclosed pay explicitly
+- Strongest evidence of fit and the most consequential unproven requirement
 - Source/apply link if useful
 
 Then provide a short prioritized recommendation list: top 3 to apply to first, plus backup/reach notes.
+
+## Application handoff
+- For revisions, preserve the prior version. Compare the exact old and new recruiter-facing text in a standalone private HTML review, including headline and summary changes. Check each final PDF with `pdfinfo` and `pdftotext -layout`; verify the most important evidence and final education line survived pagination. Keep gaps, source notes and coaching out of employer PDFs.
+- Track the version in each employer form separately from the newest local file. Revising a PDF does not replace an uploaded attachment; read back the filename before reporting it changed.
+- Treat unsubmitted browser form entries as volatile: check the current URL and read back the selected values and résumé filename after a clarification break. Preserve the tailored PDFs and long-form answers in the candidate's job-search folder so the draft can be restored. Application URLs do not transport the filled fields to another browser.
+- Ask work authorization and current/future sponsorship as distinct facts. Honor explicit review holds on required questions, and leave optional self-identification unanswered unless directed. Filling is not authorization to submit.
 
 ## Pitfalls
 - Job-board pages often block browser access; do not waste time fighting Cloudflare unless the direct employer page is unavailable.

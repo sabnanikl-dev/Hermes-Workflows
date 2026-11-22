@@ -2,6 +2,19 @@
 
 Examples illustrate voice and reasoning; do not repeat them as boilerplate. Project evidence and publishing state remain in their project files.
 
+## Voice calibration
+
+Use the examples below and Karan's actual corrections to calibrate edits, not as reusable boilerplate. Match a trait to observable language and its boundary:
+
+| Trait | Means | Does not mean | Existing anchor |
+|---|---|---|---|
+| Personal and concrete | Start with lived use and a recognizable setting | Generic AI predictions or manufactured vulnerability | Concrete opening |
+| Strategic | Explain a choice, its purpose and its tradeoff | Abstract consulting language or an agent roster as the thesis | Personal thesis; honest tradeoff |
+| Accessible | Translate a mechanism into something a novice can use | Strip necessary qualifiers or publish another obvious concept primer | Feature translated into value; purpose-based distinction |
+| Responsible | State what Karan controls and remains accountable for | Claim guaranteed safety, perfect memory or universal superiority | Honest tradeoff; clear conclusion |
+
+For enthusiasm, use specific excitement supported by Karan's own wording; do not manufacture an emotional quote to fill the profile. Attach future approved examples to the matching trait rather than adding an incident-specific rule. Keep accepted-copy evidence separate from performance evidence. During a revision, name the clarity, fidelity or usefulness problem internally; if there is none, leave the line alone.
+
 ## Effective patterns
 
 **Concrete opening**

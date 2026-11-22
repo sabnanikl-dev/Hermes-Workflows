@@ -25,7 +25,7 @@ Absorbed subsections:
 - **Georgia small-business registration research**: separate entity formation, federal/state tax registration, and location-dependent city/county licensing; distinguish mailing, registered-agent, and physical operating addresses; treat entity-name searches as preliminary only. See `references/georgia-small-business-registration.md`.
 - **Georgia state campaign-finance research**: route by filing year, inspect public PeachFile API responses, and distinguish selected disclosed sources from defensible donor rankings. See `references/georgia-campaign-finance-public-records.md`.
 - **Restaurant reservation research**: for date/time/party-size/ambiance constraints, check reservation platforms before generic search.
-- **Resume-to-role research**: extract resume facts first, build search queries from candidate profile, prioritize direct employer pages, and verify role details.
+- **Résumé-to-role research and application review**: start with the candidate’s master résumé, recent corrections and attributable project evidence. For each named role, read the employer’s screening criteria, separate minimums from preferences, and identify the strongest reason to interview the candidate and the strongest reason to pass. Lead with relevant work in the candidate’s actual job, not just side projects; distinguish what they personally built from what tools they used. For substantial revisions, deliver an employer-specific résumé and a separate private before/after review showing what changed and what still needs proof. Follow `references/resume-job-fit-research.md` for the screening and handoff procedure.
 - **Productized service reports**: combine tools/vendors, competitor analysis, economics, ICPs, GTM, and risks into an HTML business brief.
 - **Market viability gates for repo-local offer/landing-page ideas**: before polishing a market-facing draft, run bounded public research and force a continue/narrow/pivot/hold/kill decision from evidence, not vibes. See `references/market-viability-gates.md`.
 - **Passive-revenue digital product validation**: when Karan wants a PDF, prompt pack, NotebookLM/AI query pack, source map, checklist, marketplace-ready digital download, or revenue experiment loop, pair a specific NotebookLM query with public marketplace/web research, separate viability from marketability, create repo-local product packs/skills when appropriate, use autoresearch-style fixed-budget A/B/product experiment ledgers for title/price/CTA/product-surface tests, and treat Telegram approval + agent-owned account setup as part of the launch workflow. See `references/passive-revenue-digital-product-validation.md`.
@@ -39,7 +39,7 @@ Absorbed subsections:
 Full historical playbooks are preserved in `references/`.
 
 Useful support references:
-- `references/fancy-diamond-sourcing.md` — exact-ratio fancy diamond sourcing, primary report verification, optical-evidence limits, dynamic inventory pitfalls and loose-stone return terms.
+- `references/fancy-diamond-sourcing.md` — fancy diamond sourcing, photo/tag identification of ring settings and side stones, primary report verification, optical-evidence limits, public catalog lookup and loose-stone return terms.
 - `references/facebook-marketplace-local-product-research.md` — one-time local Marketplace product sourcing: exact-tier recovery, 30-mile radius verification, dynamic card extraction, direct listing checks, SSD risk checks, and near-miss handling.
 - `references/medium-member-article-research.md` — Medium member-only article workflow: public preview checks, RSS/archive/search workarounds, authorized email-code login, full-body browser extraction, and linked-reference follow-up.
 - `references/pet-friendly-hotel-research.md` — road-trip lodging research workflow using Google Travel/Hotels, Serper, Google Places photos, and portable HTML verification.
@@ -201,6 +201,7 @@ browser_snapshot()  # Get structured text content
 - Works for public Notion pages. Authenticated pages need a login-first workflow
 
 ### 4. Synthesize Output
+- For exact-product identification, lead with whether the exact item and requested specification were verified. Separate observed label text, manufacturer-confirmed facts, calculations and visual estimates; similar models are comparisons, not confirmation. Exhaust a bounded direct-catalog check before handing the lookup back to the user, and avoid padding an unresolved answer with loosely related products.
 - **Tables** for comparisons (vendors, competitors, pricing)
 - **Bullet points** for findings
 - **Clear verdicts**: USE / DON'T USE / NEEDS MORE INFO

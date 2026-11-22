@@ -7,7 +7,7 @@
     "skills attached to cron jobs whose last_run_at falls within the usage window"
   ],
   "source": "~/.hermes/skills",
-  "skill_count": 69,
+  "skill_count": 61,
   "skills": [
     {
       "name": "agent-workflow-orchestration",
@@ -28,22 +28,10 @@
       "sha256": "d1c66c7e2886509787257ff38618794a7f2874ee70aa9bb40bca5ba3e2a69922"
     },
     {
-      "name": "architecture-scope-audits",
-      "path": "software-development/architecture-scope-audits",
-      "files": 7,
-      "sha256": "570189628ff8978b295d8e6b06ad739eac252a66c82587e48bc1658117035ea5"
-    },
-    {
       "name": "artifact-output-governance",
       "path": "productivity/artifact-output-governance",
       "files": 10,
       "sha256": "8062e0ce111ffa77bc86bde70780736e6fa56d07da9da8b6e31f0396ba0f6082"
-    },
-    {
-      "name": "autonomous-coding-agents",
-      "path": "autonomous-ai-agents/autonomous-coding-agents",
-      "files": 9,
-      "sha256": "105adbc5f13a64c162913eaafd720b9226214c4c552aade5bfc84680d2162d79"
     },
     {
       "name": "baoyu-visual-storytelling",
@@ -172,12 +160,6 @@
       "sha256": "37fd478ee9b4f87a7a6c942aa853b06c774d19660524c1cc278fb2ce7b7e4196"
     },
     {
-      "name": "hermes-desktop-operations",
-      "path": "devops/hermes-desktop-operations",
-      "files": 2,
-      "sha256": "e7c697e667e7536a64e4d8b958ab3aadf101603e8686d1080c979c7a9b49484d"
-    },
-    {
       "name": "hermes-desktop-plugins",
       "path": "hermes-desktop-plugins",
       "files": 2,
@@ -226,22 +208,10 @@
       "sha256": "536c2635c0c702fa594512851e3a690300608337eaf2d4256a1bb819c251298d"
     },
     {
-      "name": "linear-work-order",
-      "path": "productivity/linear-work-order",
-      "files": 3,
-      "sha256": "9c69003a351fd6e2682ee03d4907761f4d06e2b16778819987432991126e8f9e"
-    },
-    {
       "name": "linkedin-post-workflow",
       "path": "social-media/linkedin-post-workflow",
-      "files": 3,
-      "sha256": "e9048384edcf555a5458e10c60bfa8072be7c243b1eb5f8b1468408ed5b906bd"
-    },
-    {
-      "name": "local-seo-visibility-ops",
-      "path": "productivity/local-seo-visibility-ops",
-      "files": 28,
-      "sha256": "d744588a29549f2920e033ffc49a328a93b5319c84462106ec4a1dd79f98cde5"
+      "files": 4,
+      "sha256": "f35c5d03d48427aeea92f9386098b3fd3b448f453d4bbf3ce7ee3e6ff519b112"
     },
     {
       "name": "local-web-preview",
@@ -298,12 +268,6 @@
       "sha256": "b42cbb12be4263d782012dd89dced6058d75359291b458a33c617e9362db2f56"
     },
     {
-      "name": "notebooklm-to-obsidian-synthesis",
-      "path": "note-taking/notebooklm-to-obsidian-synthesis",
-      "files": 14,
-      "sha256": "97c7dceeb1d573564f789943dc608ccd28f5788fc1c32d3c91cb26e226376e06"
-    },
-    {
       "name": "obsidian-wiki-maintenance",
       "path": "obsidian-wiki-maintenance",
       "files": 2,
@@ -314,12 +278,6 @@
       "path": "media/openrouter-image-analysis",
       "files": 1,
       "sha256": "6e47a70b4363ebeef254bf5ed8ab7efd2c67c303d306c5bf6f53da1dbd923a9d"
-    },
-    {
-      "name": "product-ui-copy-passes",
-      "path": "software-development/product-ui-copy-passes",
-      "files": 1,
-      "sha256": "9f6d26b2cdc82b52001a7d977dbdd5f39aca0826e8dfba4d5ff7ee4a9906e695"
     },
     {
       "name": "productivity-integrations",
@@ -334,16 +292,10 @@
       "sha256": "519a2b0cdc303f6df8b5a64bb2bccbae6530e054bf1777dcca894d0c5671fbf6"
     },
     {
-      "name": "pull-request-review-preflight",
-      "path": "software-development/pull-request-review-preflight",
-      "files": 4,
-      "sha256": "cdae8b86a3624f7507221f2e0fc0e9909ac8dc292d82aa45bff184340b0e8b00"
-    },
-    {
       "name": "research-workflow",
       "path": "research/research-workflow",
       "files": 21,
-      "sha256": "09f2dc8f1d77dc7eb4ef7e8b3ffe3eaad445bba7d94447885e8c7d7b7e216bf6"
+      "sha256": "236e297dded82203512ac73226d110d8b784b8069814f2e8819d92e73adb3e17"
     },
     {
       "name": "review-artifact-relay-and-state-barriers",
@@ -361,7 +313,7 @@
       "name": "scheduled-monitoring-workflows",
       "path": "devops/scheduled-monitoring-workflows",
       "files": 8,
-      "sha256": "59366263fabac2686608092d247322c3e2d8dbbc565ed0bcdce567249d699cc5"
+      "sha256": "319754df2348b76588937e69e1233e3fc725062499f044a7442e63adc30e19e1"
     },
     {
       "name": "scoped-child-agent-execution",

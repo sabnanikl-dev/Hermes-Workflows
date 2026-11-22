@@ -40,5 +40,6 @@ State the authority split explicitly:
 - Do not call a server healthy merely because its health endpoint responds and the workflow is active; inspect scheduled execution status and production/test mode.
 - Do not use plain `source` for non-exported dotenv assignments when launching a child process.
 - Do not import a sanitized repository artifact wholesale over a live workflow; preserve runtime credentials, schedule, IDs, and settings from the live export.
+- Verify process identity before a recovery stop using the start receipt, listener PID, working directory, and resolved executable. n8n can replace its command-line title with `n8n start`, so requiring the original script path in `ps command` rejects the correct process. Do not weaken this to a title-only match; preserve the independent checks and use graceful termination only after confirming no in-flight executions.
 - Do not leave the temporary trigger installed or the scheduled workflow inactive.
 - Do not turn an endpoint/TLS verification problem into a claim that reconciliation failed when execution evidence and authenticated target readback prove convergence; report endpoint verification separately.
