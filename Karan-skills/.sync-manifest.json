@@ -7,19 +7,13 @@
     "skills attached to cron jobs whose last_run_at falls within the usage window"
   ],
   "source": "~/.hermes/skills",
-  "skill_count": 61,
+  "skill_count": 57,
   "skills": [
     {
       "name": "agent-workflow-orchestration",
       "path": "devops/agent-workflow-orchestration",
       "files": 22,
       "sha256": "ff7dd5c8f028481c58975ce6221f04971fb22320ce6e5ecb11f4c47409019cd9"
-    },
-    {
-      "name": "agentic-pr-lifecycle",
-      "path": "software-development/agentic-pr-lifecycle",
-      "files": 1,
-      "sha256": "8a74a4b6d4152b3467166aa50b88b14d3909dd01c3545b3d248968fb3a907fd1"
     },
     {
       "name": "amanda-job-lead-search",
@@ -44,6 +38,12 @@
       "path": "brand-website-from-inspiration",
       "files": 2,
       "sha256": "845ad0a11e34e79cf2f6f78b22429568254fb1943e525965df306ab5f4b00283"
+    },
+    {
+      "name": "client-automation-workflow-scaffolding",
+      "path": "devops/client-automation-workflow-scaffolding",
+      "files": 4,
+      "sha256": "06f1578fddc27dc5c2726b39ab3432aa8ad7ca1ccb074d0198302c717b52c82b"
     },
     {
       "name": "code-review",
@@ -94,12 +94,6 @@
       "sha256": "f59a6cefcc6a0f055ef9c46c04b6507e20bc97d04cc89e7439f66a67bdaf5616"
     },
     {
-      "name": "femme-events-design",
-      "path": "branding/femme-events-design",
-      "files": 8,
-      "sha256": "21e14cc71648341b45315feb631223a2d0fd2a370f38f4401e1a540af6d448cf"
-    },
-    {
       "name": "firecrawl-interact",
       "path": "firecrawl-interact",
       "files": 1,
@@ -116,12 +110,6 @@
       "path": "software-development/generated-artifact-proofing",
       "files": 11,
       "sha256": "4d3f27bcc3331af353d449ecfc654267e1d9c937bc863aef319b25ed3bb0625a"
-    },
-    {
-      "name": "georgia-public-campaign-finance",
-      "path": "research/georgia-public-campaign-finance",
-      "files": 1,
-      "sha256": "faa2f2680e712185cb35742e0a847b47e7718813bb7395cb934a694d54871ee7"
     },
     {
       "name": "github-issue-specs",
@@ -283,7 +271,7 @@
       "name": "productivity-integrations",
       "path": "productivity/productivity-integrations",
       "files": 82,
-      "sha256": "29a9f59893671b0699f5d99c92ab3f5b09091087f1e41d5e5a4e5ff1b9bbb172"
+      "sha256": "2c3dc5fb1c18b0a328d8f39e4306bf8f31c47cf78a2c400f9ecbb189c6018353"
     },
     {
       "name": "project-kickoff",
@@ -298,12 +286,6 @@
       "sha256": "236e297dded82203512ac73226d110d8b784b8069814f2e8819d92e73adb3e17"
     },
     {
-      "name": "review-artifact-relay-and-state-barriers",
-      "path": "software-development/review-artifact-relay-and-state-barriers",
-      "files": 21,
-      "sha256": "6f279b777e65ef2e21d2d8e16f4a02259b96ad5f0e9f3f0466233346c1a65dc4"
-    },
-    {
       "name": "risk-proportional-pr-orchestration",
       "path": "software-development/risk-proportional-pr-orchestration",
       "files": 7,
@@ -314,12 +296,6 @@
       "path": "devops/scheduled-monitoring-workflows",
       "files": 8,
       "sha256": "319754df2348b76588937e69e1233e3fc725062499f044a7442e63adc30e19e1"
-    },
-    {
-      "name": "scoped-child-agent-execution",
-      "path": "devops/scoped-child-agent-execution",
-      "files": 6,
-      "sha256": "c6ff4e41e391e1dd08b63b5881932d8c8a36dd4d6ce99d54cc2d4fdec357a533"
     },
     {
       "name": "session-librarian",
@@ -346,12 +322,6 @@
       "sha256": "a953cc3630b2e9763e6fc2106db26e2eb3153769eb7fdadd0dd972b5b32e2e3e"
     },
     {
-      "name": "verified-merge-closeout",
-      "path": "software-development/verified-merge-closeout",
-      "files": 7,
-      "sha256": "49f75246f8217ae409a98fcd551056eadb5e97040a8e03ec661b73c87f683a3d"
-    },
-    {
       "name": "web-application-qa",
       "path": "software-development/web-application-qa",
       "files": 14,
@@ -368,6 +338,12 @@
       "path": "creative/writing-humanization-and-voice-editing",
       "files": 3,
       "sha256": "3fece8260778ae1406d13a39dab7d19a47823547674da32d5bc9f99ce02b0b9a"
+    },
+    {
+      "name": "writing-plans",
+      "path": "software-development/writing-plans",
+      "files": 1,
+      "sha256": "10f90617ee2ab1a78f157a48b9006d15a82761e2316bf6b360857c14a748a0d5"
     },
     {
       "name": "xitter",

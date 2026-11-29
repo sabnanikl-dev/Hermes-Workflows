@@ -69,7 +69,15 @@ Use the absorbed Google Workspace helper scripts for read-only checks:
 
 ### Google Sheets shopping-list workflow
 
-Use this when turning a plan, build-out, event, or purchase roadmap into a Google Sheet.
+Choose the layout by who fills it in: a family contributing wishes needs a place to type; a buyer comparing options needs a decision table.
+
+**Shared family wish lists**
+1. On an existing list, use `gws sheets spreadsheets get` and `values batchGet` before changing the layout. Preserve the same link and keep each existing wish, link, and size together. If an entry has no clear owner, leave it intact rather than assigning it by guesswork.
+2. Use **one visible tab, with a clearly marked section per person**. Put the first name in the section heading once, not in a column on every row. When the roster is unknown, make editable `First Name` headings with several blank rows below each; relatives can claim a section without a roster interview.
+3. Freeze a short instruction and plain column labels: **Gift idea · Purchase link · Size / color · Notes**. Only the wish is required. Skip priority dropdowns, buyer status, and separate preferences tabs unless requested. For Christmas, use an evergreen banner, alternating holly-red and green name bands, and a gold accent; keep entry cells pale and legible.
+4. Write labels with `values batchUpdate`; use `spreadsheets batchUpdate` to merge only section headings, not entry rows. Avoid a global sort or filter on this layout: the name belongs to the block, so sorting individual wishes can separate them from their owner. Read back headings, merged ranges, entry-row spacing, and visible tabs before sharing the link.
+
+**Researched shopping lists and purchase roadmaps**
 
 1. **Resolve the subject first.** A shopping list without its build/event/use case is underspecified; retrieve prior context if possible, otherwise ask one focused question.
 2. **Research before pricing.** Use current retailer/manufacturer sources for pivotal items and present ranges rather than pretending a volatile SKU price is fixed. Include purchase links as formulas (`HYPERLINK`) or dedicated link columns.

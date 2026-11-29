@@ -1,8 +1,10 @@
 # Google Sheets shopping lists: reusable playbook
 
-## Sheet shape
+## Researched purchase roadmap: sheet shape
 
-Use two tabs:
+For a buyer comparing researched options, use two tabs. For family members contributing their own wishes, use the single-tab, per-person layout in SKILL.md instead.
+
+Roadmap tabs:
 
 1. **Shopping List** — filterable, frozen header.
 2. **Sources & Notes** — price/compatibility citations, date checked, and decision rationale.
