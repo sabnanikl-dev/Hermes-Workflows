@@ -7,7 +7,7 @@
     "skills attached to cron jobs whose last_run_at falls within the usage window"
   ],
   "source": "~/.hermes/skills",
-  "skill_count": 57,
+  "skill_count": 58,
   "skills": [
     {
       "name": "agent-workflow-orchestration",
@@ -91,7 +91,13 @@
       "name": "email-action-workflow",
       "path": "productivity/email-action-workflow",
       "files": 3,
-      "sha256": "f59a6cefcc6a0f055ef9c46c04b6507e20bc97d04cc89e7439f66a67bdaf5616"
+      "sha256": "4998f0fefeef2ff6ae26a6b87af6692fb7da4d9a7e8279c21d7bf27900d709a8"
+    },
+    {
+      "name": "femme-events-design",
+      "path": "branding/femme-events-design",
+      "files": 8,
+      "sha256": "21e14cc71648341b45315feb631223a2d0fd2a370f38f4401e1a540af6d448cf"
     },
     {
       "name": "firecrawl-interact",
@@ -116,12 +122,6 @@
       "path": "github/github-issue-specs",
       "files": 4,
       "sha256": "6a1e0261d49e31c6c6456e224b55dcfaa9222bbb9ff533c7e3309994c1f49da2"
-    },
-    {
-      "name": "github-issue-to-pr",
-      "path": "github/github-issue-to-pr",
-      "files": 1,
-      "sha256": "f9cf8d1757eedce42fc7050d13e5bf250e3615536c2865f40e7e86fc3f358615"
     },
     {
       "name": "github-operations",
@@ -258,8 +258,8 @@
     {
       "name": "obsidian-wiki-maintenance",
       "path": "obsidian-wiki-maintenance",
-      "files": 2,
-      "sha256": "58f176dfc2a53bc00445a19547640e78ed79e0d336e69ab08bb765577a80f5e0"
+      "files": 3,
+      "sha256": "abdbbe0aff1bc7b0d1c889fed312d6bf911952117b7a5343f0e6fcacf9d1ead3"
     },
     {
       "name": "openrouter-image-analysis",
@@ -271,7 +271,7 @@
       "name": "productivity-integrations",
       "path": "productivity/productivity-integrations",
       "files": 82,
-      "sha256": "2c3dc5fb1c18b0a328d8f39e4306bf8f31c47cf78a2c400f9ecbb189c6018353"
+      "sha256": "79011466f130ff39751589553a9f21c92f6b9cf25d902c2e7c8d993f698fbcec"
     },
     {
       "name": "project-kickoff",
@@ -326,6 +326,12 @@
       "path": "software-development/web-application-qa",
       "files": 14,
       "sha256": "d8ba8ff89a2ed5d71fa450800b796ab86e853e44170465c30138d15de59195d8"
+    },
+    {
+      "name": "wiki-health-check",
+      "path": "obsidian-wiki-maintenance/wiki-health-check",
+      "files": 1,
+      "sha256": "8febafac5894ad6117d079ef05a44f9f0f8a09e4ea492b80a79aa2d823ea6c9b"
     },
     {
       "name": "workflow-pattern-adaptation",

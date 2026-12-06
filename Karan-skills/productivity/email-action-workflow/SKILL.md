@@ -16,13 +16,7 @@ description: Workflow for taking action on emails referenced by the user — esp
 ## Step-by-Step Process
 
 ### 1. Fetch the Actual Email
-```python
-# Using the google-workspace skill
-python ~/.hermes/skills/productivity/google-workspace/scripts/google_api.py gmail get <message_id>
-```
-- The message ID is usually visible in the cronjob report or email summary
-- If unknown, search Gmail for the subject/sender to locate it
-- For Karan, prefer the `google-workspace` direct API / CLI path over Gmail MCP. If an MCP Gmail search/get call times out or hangs, stop retrying MCP and switch to `google_api.py` or the raw Gmail API with the existing token.
+Load `productivity-integrations` → **Gmail triage** for the maintained read-only helper and its location. Use `gmail get <message_id>` with the ID from the report; if it is missing, search by sender and subject, then fetch the matching message. Prefer the direct API/CLI over Gmail MCP; a stalled MCP call is a reason to switch to the direct read, not to draft from the report.
 
 ### 2. Read the Full Body — Including Forwarded Content
 - Read the entire `body` field from the API response
@@ -73,7 +67,7 @@ When an outreach email asks a stakeholder to supply facts or approvals:
 - Once the user explicitly approves sending, send the email and then verify the sent message from Gmail, not just the CLI return text.
 - Verify recipient, subject, `SENT` label when available, and key body strings/links.
 - If `gws` can read Gmail but sending fails with insufficient scopes, see `references/gmail-send-gws-scope-fallback.md` for the Python-helper fallback that hides `gws` from `PATH` and uses the Hermes OAuth token directly.
-- For client/consultancy emails, preserve the required signature exactly when applicable: `Hermes, Karan’s personal agent`.
+- For any email from `karanagent20@gmail.com`, show the exact signature `Hermes, Karan’s personal agent` in the approval draft and preserve it in the sent message. The sender is Hermes, not Karan.
 
 ## Example: What Went Wrong vs. Right
 
