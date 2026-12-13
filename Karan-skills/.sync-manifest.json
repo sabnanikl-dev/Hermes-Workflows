@@ -7,13 +7,19 @@
     "skills attached to cron jobs whose last_run_at falls within the usage window"
   ],
   "source": "~/.hermes/skills",
-  "skill_count": 58,
+  "skill_count": 53,
   "skills": [
     {
       "name": "agent-workflow-orchestration",
       "path": "devops/agent-workflow-orchestration",
       "files": 22,
       "sha256": "ff7dd5c8f028481c58975ce6221f04971fb22320ce6e5ecb11f4c47409019cd9"
+    },
+    {
+      "name": "agentic-pr-lifecycle",
+      "path": "software-development/agentic-pr-lifecycle",
+      "files": 1,
+      "sha256": "8a74a4b6d4152b3467166aa50b88b14d3909dd01c3545b3d248968fb3a907fd1"
     },
     {
       "name": "amanda-job-lead-search",
@@ -76,12 +82,6 @@
       "sha256": "719b33b812ee7dcc53f5fc3e9142470d53e02e816f7385c1e47695f6bbb19a4b"
     },
     {
-      "name": "debugging-hermes-tui-commands",
-      "path": "software-development/debugging-hermes-tui-commands",
-      "files": 1,
-      "sha256": "2ba1e1b975f76ebebafff0e51447566bb0fabcd44852dc2a63161d1cde844567"
-    },
-    {
       "name": "design-mode-toolkit",
       "path": "devops/design-mode-toolkit",
       "files": 2,
@@ -124,22 +124,16 @@
       "sha256": "6a1e0261d49e31c6c6456e224b55dcfaa9222bbb9ff533c7e3309994c1f49da2"
     },
     {
+      "name": "github-issue-to-pr",
+      "path": "github/github-issue-to-pr",
+      "files": 1,
+      "sha256": "f9cf8d1757eedce42fc7050d13e5bf250e3615536c2865f40e7e86fc3f358615"
+    },
+    {
       "name": "github-operations",
       "path": "github/github-operations",
       "files": 32,
       "sha256": "472a837153eec5af7c18a3c6fe4882a39152cc05576c899de84d5cff0da3f8e9"
-    },
-    {
-      "name": "google-analytics-ga4",
-      "path": "productivity/google-analytics-ga4",
-      "files": 9,
-      "sha256": "83aa8e9de61f4fc263cd6b07fdf61317a39f3b0a6621cfda14bc760eca8c9979"
-    },
-    {
-      "name": "google-search-console",
-      "path": "productivity/google-search-console",
-      "files": 4,
-      "sha256": "4567af1f84d53b5f0cdfe4735843b1b5dc7e6a5b8b0571e555b006bd14374de4"
     },
     {
       "name": "hermes-brain-wiki",
@@ -187,7 +181,7 @@
       "name": "knowledge-memory-workflows",
       "path": "note-taking/knowledge-memory-workflows",
       "files": 9,
-      "sha256": "46ff5776569b551b00a6825122e83ac01ea5f47457491fa61d3313df6bb598a2"
+      "sha256": "cf19e1623d5e88a26f051a67bb32b29fb4b2e6acf070c8c17bdba33df05fe6fc"
     },
     {
       "name": "linear",
@@ -206,12 +200,6 @@
       "path": "devops/local-web-preview",
       "files": 6,
       "sha256": "912229ada9a1b85c2d97a04c13ca7cc1baa6c5e1f4a6ff07a5b66977c1e1f477"
-    },
-    {
-      "name": "mac-storage-cleanup-review",
-      "path": "devops/mac-storage-cleanup-review",
-      "files": 2,
-      "sha256": "1f5f70f2f8228afc0ebba31868eb75f49d134a4b7e22536a9b47d61177d8b0c3"
     },
     {
       "name": "mcporter",
@@ -250,12 +238,6 @@
       "sha256": "a44fa33195409816db856b7857f06027463a9c5610955136f0b865653d95990b"
     },
     {
-      "name": "negative-space-verification",
-      "path": "software-development/negative-space-verification",
-      "files": 4,
-      "sha256": "b42cbb12be4263d782012dd89dced6058d75359291b458a33c617e9362db2f56"
-    },
-    {
       "name": "obsidian-wiki-maintenance",
       "path": "obsidian-wiki-maintenance",
       "files": 3,
@@ -272,12 +254,6 @@
       "path": "productivity/productivity-integrations",
       "files": 82,
       "sha256": "79011466f130ff39751589553a9f21c92f6b9cf25d902c2e7c8d993f698fbcec"
-    },
-    {
-      "name": "project-kickoff",
-      "path": "devops/project-kickoff",
-      "files": 6,
-      "sha256": "519a2b0cdc303f6df8b5a64bb2bccbae6530e054bf1777dcca894d0c5671fbf6"
     },
     {
       "name": "research-workflow",
@@ -302,12 +278,6 @@
       "path": "productivity/session-librarian",
       "files": 1,
       "sha256": "149043c438958a93377d16e101144875ce8263f9184899659b8276884b6307b3"
-    },
-    {
-      "name": "software-development-lifecycle",
-      "path": "software-development/software-development-lifecycle",
-      "files": 18,
-      "sha256": "a9935ef31b790acaafc729e1c37584e03a732d1c264b409a78735432d694b115"
     },
     {
       "name": "subagent-driven-development",
